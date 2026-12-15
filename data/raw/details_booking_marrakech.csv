@@ -1,0 +1,145 @@
+﻿lieu_id,lat,lng,adresse,sn_personnel,sn_equipements,sn_proprete,sn_confort,sn_qualite_prix,sn_situation,sn_wifi
+c6195a9350,31.592153844924816,-7.989923202610778,"Boulevard Mohamed VI, L'Agdal, 40000 Marrakech, Maroc",8.8,8.4,8.6,8.7,8.3,8.2,8.3
+54bf751544,31.686454502456204,-7.968859076499939,"Circuit de la palmeraie, 40000 Marrakech, Maroc",9.4,8.1,8.6,8.6,8.2,8.6,8.3
+cc85dc7020,31.626156984978,-8.020823762127,"Rue Abou Bakr Seddiq, L’Hivernage, 40000 Marrakech, Maroc",8.6,8.0,8.2,8.2,8.1,8.2,9.6
+f2be076e93,31.6166266,-7.9894952,"48 Derb Rahala Road Quartier Kasbah, Kasbah, 40000 Marrakech, Maroc",9.4,8.5,9.0,9.0,8.6,9.1,9.0
+e4378c53ca,31.62482589370135,-7.988356053829193,"59,Sidi Bouloukate , Médina, 40040 Marrakech, Maroc",9.1,7.6,8.0,7.9,8.4,9.4,8.5
+44ddfe8f46,31.6268911,-8.0165303,"Rue Abou Bakr Seddiq Appartement M1, L’Hivernage, 40000 Marrakech, Maroc",5.7,5.7,5.6,5.7,5.5,6.2,2.5
+6d708ccdb9,31.628353511549314,-8.017411052557375,"Rue ezzoubair ben el aoumame Residence nour 7 bloc 2,1er etg apt 3, L’Hivernage, 40000 Marrakech, Maroc",8.6,8.8,9.1,9.3,9.0,9.3,
+41b5b017f4,31.64884,-7.936409,"Route Fés, km 6 Annakhil, 40007 Marrakech, Maroc",8.9,8.0,8.3,8.4,7.7,8.1,6.9
+cba4d460f6,31.624717652800545,-7.988656453524072,"50 Rue Sidi Bouloukate, Riad Zitoun Lakdim, Médina, 20000 Marrakech, Maroc",8.3,7.4,7.7,7.7,8.3,9.2,8.9
+3238780b25,31.6256052,-7.9869805,"33 Derb Zaari, Médina, 40000 Marrakech, Maroc",9.3,7.8,8.1,8.3,8.2,9.5,9.4
+cfd1c7d4d9,31.6223609,-7.9882441,"6 Rue El Moustachfa, Médina, 40000 Marrakech, Maroc",9.7,8.9,9.0,9.3,9.2,9.7,9.3
+e2e0a2eb00,31.650061709240237,-7.978974915344241,"Circuit de la Palmeraie - BP 1585, 40007 Marrakech, Maroc",9.0,8.5,8.8,8.9,8.3,8.4,7.9
+3346bb029d,31.62385768604193,-8.012450337409973,"Avenue Mohamed VI, L’Hivernage, 40000 Marrakech, Maroc",8.8,8.0,8.4,8.5,8.0,8.9,8.4
+82db1ef9a8,31.4785476004762,-7.88568347499865,"Km 15 Route Ourika P2017 , 40000 Marrakech, Maroc",9.0,7.6,8.1,8.0,8.1,7.3,10.0
+f920abd37c,31.59305624512763,-7.988608711114466,"Avenue du 7ème Art Zone Touristique Agdal, L'Agdal, 40000 Marrakech, Maroc",8.8,7.6,8.4,8.3,8.0,8.7,7.6
+bba2ea51be,31.714199395365593,-7.99481505758056,"Route de Casablanca, 40000 Marrakech, Maroc",9.4,9.2,9.2,9.3,8.7,8.3,9.0
+e008975084,31.624036994100557,-7.987765454658984,"113, Rue Sidi Boloukate Riad Zaitoune Lakdim, Médina, 40000 Marrakech, Maroc",8.5,7.3,7.8,7.6,8.3,9.1,7.9
+ae6878a791,31.682083947788406,-8.062102693054157,"Rond Point Azzouzia-Station Service Petromine , 40000 Marrakech, Maroc",7.9,7.1,7.5,7.5,7.1,6.3,4.9
+e60ff5b4e1,31.623882352532018,-7.988278269767761,"96 Sidi Bouloukat, Medina, Médina, 40000 Marrakech, Maroc",9.5,8.3,8.8,8.7,8.3,9.3,8.4
+86e207bb31,31.4638688430737,-7.89099980520779,"Route de l'Ourika KM 18, 40000 Marrakech, Maroc",9.4,9.0,9.2,9.2,9.0,8.4,8.3
+387e38a1f8,31.6258936,-7.9865338,"Hotêl Afriquia Garden, Médina, 40000 Marrakech, Maroc",9.7,8.8,9.0,8.9,9.2,9.8,8.9
+f1b76d083f,31.62567045465914,-7.986786443551261,"Derb Zaari 4, Médina, 40000 Marrakech, Maroc",9.6,8.9,9.3,9.2,9.0,9.8,8.8
+72c7b67384,31.626814864270788,-8.016402572393417,"N 1 Angle Abou Baker Seddik et Omar Ben Khattab Hivernage, L’Hivernage, 40000 Marrakech, Maroc",8.4,7.2,7.6,7.6,7.7,8.4,7.4
+3f06fc4fe7,31.4174095417893,-8.08015471817045,"km 25 Route du Barrage Agafay Marrakech, Marrakech, Maroc",9.3,9.6,9.5,9.8,8.7,9.5,8.8
+ae86ba17f0,31.6239280309936,-8.00734609365463,"Avenue Du Président Kennedy, L’Hivernage, 40000 Marrakech, Maroc",8.6,7.2,7.8,7.8,7.7,8.7,6.5
+e77903d9de,31.622715260233026,-8.002373278141022,"Rue Haroun Errachid, Hivernage, L’Hivernage, 40000 Marrakech, Maroc",8.2,7.3,7.7,7.8,7.2,9.0,8.2
+b0315f00a9,31.686271911366955,-7.97383725643158,"Circuit de la Palmeraie BP 1488, 40000 Marrakech, Maroc",9.5,9.0,9.4,9.3,8.9,8.8,7.5
+2ad5c286a0,31.63221460566325,-8.011495615660806,"79 Boulevard Moulay Rachid Gueliz Marrakech, Guéliz, 40000 Marrakech, Maroc",8.4,7.8,8.1,8.1,8.1,8.7,8.0
+12450e621d,31.6361279,-8.014107899999999,"115 Boulevard Mohammed V, Guéliz, 40000 Marrakech, Maroc",8.4,7.1,7.8,7.8,7.4,8.7,8.0
+e8f177f6ca,31.6698137012754,-8.010993897914886,"Marjan Square, 40000 Marrakech, Maroc",8.7,7.7,8.0,8.0,7.9,8.3,7.7
+aace749058,31.66393879921669,-7.899635319583126,"Commune Rurale Alouidane, Sidi Youssef Ben Ali, Amerchich, 40000 Marrakech, Maroc",9.5,8.8,8.9,9.0,8.5,8.4,8.4
+7754b57479,31.628678987529693,-7.981430117582697,"BEN SALEH DERB ABDELWASAA N 03, Médina, 40000 Marrakech, Maroc",9.8,9.1,9.3,9.3,9.3,9.3,8.5
+b6ee3ee82c,31.431573815877023,-8.190949021816769,"commune d'Agafay، AGAFAY, 40000 Marrakech, Maroc",8.5,8.6,8.9,8.8,7.7,9.1,7.4
+30d323ae5d,31.634054392309707,-8.015180826187134,"147 rue Mohamed El Baqual Gueliz, Guéliz, 40000 Marrakech, Maroc",8.2,7.4,7.9,7.9,7.8,8.3,8.1
+5607d0e896,31.578649678204226,-7.982986271381378,"Avenue Mohamed VI Zone Touristique Agdal, L'Agdal, 40000 Marrakech, Maroc",9.1,8.5,8.5,8.6,8.1,8.7,7.9
+7f3062aed6,31.639297060192,-8.017378302343,"Rue Rahal Ben Ahmed 05, 40000 Marrakech, Maroc",8.4,6.8,7.4,7.2,7.5,7.7,7.7
+fde2de603e,31.637760356759294,-8.01214129999994,"Rue Ibn Aicha, Gueliz, 40000 Marrakech, Maroc",8.7,7.6,8.1,8.0,8.0,8.4,7.8
+ba02280439,31.663326483404425,-8.065187931060791,"Douar Bouchareb, 40000 Marrakech, Maroc",8.6,8.2,8.4,8.4,7.8,7.8,9.6
+ca3d6ad025,31.668263,-8.060929,"Les Portes de Laazouzia-Targa, 40170 Marrakech, Maroc",8.8,8.1,8.4,8.4,8.3,7.9,7.7
+63981fb48d,31.62763728027451,-8.003573338623028,"Avenue Echouhada, L’Hivernage, 40000 Marrakech, Maroc",7.6,6.3,6.8,6.9,7.1,8.5,6.6
+23c68b2509,31.67237567582654,-7.955877184867859,"Douar Abiad, Circuit De La Palmeraie, Bp 513, 40000 Marrakech, Maroc",9.7,9.5,9.6,9.7,9.0,9.3,8.6
+56b8db4053,31.625485653112936,-7.974926233291626,"14 derb Tbib - Bab Gehmat Médina, Médina, 40000 Marrakech, Maroc",9.4,8.9,9.1,9.1,9.0,8.6,5.3
+dbbeabdbd4,31.6269085021415,-7.9924651980400085,"43, Derb Moulay Abdellah Ben Hssein Laksour, Médina, 40000 Marrakech, Maroc",9.6,9.3,9.4,9.3,9.0,9.7,9.1
+997f4d3973,31.635337808196986,-7.992497384548187,"Quartier Sidi Ben Slimane, 155 Derb El Faran, Médina, , Médina, 40000 Marrakech, Maroc",9.3,8.6,8.8,8.7,8.7,8.6,8.2
+da7ed767fa,31.6490285210695,-7.9227814078331,"Lot B6, Zone de Zahrat Annakhil Lot B6, Zone de Zahrat Annakhil, 40000 Marrakech, Maroc",9.3,8.9,9.2,9.2,8.6,8.4,8.2
+a712877903,31.63620099088904,-8.015022566509288,"87, Bd Mohamed V, Guelliz, Guéliz, 40000 Marrakech, Maroc",7.8,6.6,6.9,6.8,6.9,8.1,6.4
+23820d799e,31.628184945452563,-7.9867872261338,"143 Derb Aarjane Rahba Lakdima, Médina, 40008 Marrakech, Maroc",9.5,8.5,8.8,9.1,8.8,9.3,8.0
+081605bcec,31.629164704837248,-8.01788627780151,"AV.HASSAN 2 ET R.ZOBAIR, L’Hivernage, 40000 Marrakech, Maroc",9.8,9.5,9.6,9.7,9.3,9.4,9.7
+e6485acec3,31.640179004087074,-8.01859125494957,"Avenue Abdelkrim El Khattabi Gueliz , 40000 Marrakech, Maroc",7.9,6.5,6.8,6.8,6.8,8.0,6.7
+5a1a111af4,31.634259416076993,-8.015464416275107,"19 Boulevard Mansour Eddahbi , Guéliz, 40000 Marrakech, Maroc",9.0,8.0,8.4,8.5,8.3,8.8,8.4
+7840662a9b,31.626650377263232,-7.982125235343119,"derb el warda trik tikhizrit, Médina, 40000 Marrakech, Maroc",10.0,9.7,9.9,9.8,9.6,9.7,9.1
+64d1becf7e,31.630419,-8.015088,"18 Avenue Hassan II, Guéliz, 40000 Marrakech, Maroc",8.3,6.9,7.4,7.5,7.1,8.5,7.7
+de9be684c5,31.623745240900448,-7.988133430480957,"Riad zitoun kadim, derb el khadar N 16, Médina, 40000 Marrakech, Maroc",9.7,8.6,8.9,8.9,9.0,9.4,8.4
+434072f148,31.631185828518,-7.983988938733,"6 Kaat Benahid, Médina, 40000 Marrakech, Maroc",9.6,9.1,9.5,9.4,9.4,9.4,10.0
+94e21e4020,31.625684350833424,-7.994002103805542,"279 Avenue Mohamed V, Médina, 40000 Marrakech, Maroc",8.7,6.7,7.3,7.2,7.4,9.3,8.4
+080d5539fe,31.627206941963,-7.985226444835,"N° 35 derb dabachi sidi ben aissa Medina, Médina, 40000 Marrakech, Maroc",9.9,9.2,9.4,9.3,9.3,9.6,8.8
+e7e5a199cd,31.614846711958688,-7.987728416919708,"48, Derb Ben Zina Kasbah, Kasbah, 40000 Marrakech, Maroc",9.2,8.4,8.9,8.8,9.0,9.0,9.5
+cd48698993,31.628925913278582,-7.994137568930579,"Rue Fatima Zahra 37, Médina, 40000 Marrakech, Maroc",9.8,9.1,9.3,9.2,9.1,9.5,8.8
+b450ad2899,31.624105191171427,-8.014481925778227,"Avenue Mohamed VI, L’Hivernage, 40000 Marrakech, Maroc",9.1,8.8,9.0,9.0,8.3,9.2,8.1
+cb240add3a,31.6262442,-7.9810934,"ARSET EL HOUTA DERB CHERATTA N°23, Médina, 40000 Marrakech, Maroc",10.0,9.4,9.8,9.8,9.4,9.5,5.0
+0e34b68e3f,31.62181512322173,-7.9831783845169175,"71, Derb Jamaâ - Riad Zitoun Jdid, Médina, 40000 Marrakech, Maroc",9.9,9.0,9.3,9.4,9.2,9.6,9.0
+3a94ce0501,31.58730364228,-8.029192614336,"77 lotissement Miftah Al Atlas Marrakech, 40160 Marrakech, Maroc",9.3,8.6,9.1,9.1,8.8,8.1,9.6
+787b15b714,31.6241366,-7.9892146,"Passage Prince Moulay Rachid, Médina, 40000 Marrakech, Maroc",8.8,7.5,8.1,7.9,8.1,9.3,8.4
+de03d9f981,31.63279722132145,-8.014170974493027,"30, Avenue Moulay Rachid, Guéliz, 40000 Marrakech, Maroc",7.7,6.2,6.5,6.5,6.5,8.0,8.3
+18c1ecaee2,31.62898906563959,-7.982350587844849,"3 Derd Hajjama, Médina, 40000 Marrakech, Maroc",9.9,9.5,9.6,9.7,9.3,9.3,8.6
+fef25a9d8b,31.597231594325027,-7.987610830688476,"Avenue du 7ème Art, L'Agdal, 40000 Marrakech, Maroc",8.1,7.3,7.7,7.7,7.4,8.0,8.0
+19e064795a,31.6272917,-7.99175,"Rue Fhal Zefriti, Médina, 40000 Marrakech, Maroc",9.9,9.1,9.4,9.2,9.2,9.8,
+2b94921941,31.62641655963406,-7.980588376522064,"27 Derb Cherrata Arset El Houta, Médina, 44000 Marrakech, Maroc",9.8,9.4,9.5,9.6,9.4,9.2,9.1
+25b56fde44,31.62679430960363,-7.985046207904816,"138 Derb Gachgach,Dabachi, Médina, 40000 Marrakech, Maroc",10.0,9.8,9.9,9.9,9.8,9.8,9.3
+5f04e766f5,31.636165624885,-7.99088403582573,"6 Rue Bin Touahane- Sidi Ben Slimane, Médina, 40000 Marrakech, Maroc",10.0,9.9,9.9,10.0,9.8,9.7,10.0
+b3d1b4d8ca,31.6264667827569,-7.98484911418263,"148, Derb Gach Gach, Médina, 40000 Marrakech, Maroc",9.9,9.7,9.8,9.9,9.5,9.8,9.3
+f1877dac48,31.640400302734836,-7.989248924610504,"Zaouia El Abassia, Marrakech, Maroc",10.0,9.7,9.9,9.8,9.7,8.8,8.3
+717c2a201f,31.612286,-7.904374,"BP 22788 - Route de Ouarzazate 40000 Marrakech, 40000 Marrakech, Maroc",9.9,9.8,9.9,9.9,9.1,9.0,9.1
+129d286bfa,31.6319122,-7.9890925,"7 Derb El Ouartani, Mouassine, Médina, 40000 Marrakech, Maroc",9.9,9.4,9.7,9.7,9.5,9.9,9.5
+33d659ecfd,31.619346369628623,-7.995128631591797,"149 derb sidi M'barek Quartier Sidi mimoun, 40000 Marrakech, Maroc",10.0,9.6,9.7,9.8,9.4,9.6,8.8
+5dc83f8d00,31.57377443235321,-7.981112748384476,"Km 7 route de l'ourika, 40000 Marrakech, Maroc",9.9,9.9,10.0,10.0,9.9,9.3,9.5
+605c0a265e,31.623626439604,-7.988580560015,"N°22, 23 Derb Essandouk El Bali, Riad El Moukha, Médina, Médina, 40000 Marrakech, Maroc",9.9,9.7,9.8,9.8,9.6,9.9,9.7
+814901e241,31.50335608526539,-7.793918758129166,"Kssour Jenane Villa N°7 TAMAZOUZTE 42272 AIT OURIR MARRAKECH, 42272 Marrakech, Maroc",9.9,9.7,9.9,9.9,9.8,9.2,10.0
+2ce60ced4b,31.6285964,-8.007320604299,"Rue el Imam Chafii- gueliz, Guéliz, 40000 Marrakech, Maroc",9.9,9.4,9.7,9.7,9.6,9.7,9.2
+83bf120ba8,31.624090067689,-7.984631396244,"Rue Douar Graoua, Médina, 40000 Marrakech, Maroc",10.0,9.8,9.9,9.8,9.8,9.9,8.8
+31646a5674,31.63277056516,-7.99214506596592,"4 Av. El Glaoui Dar Debagh Sghira 8, Dar El Bacha, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.8,9.7,9.6,9.7,8.5
+ad71808a64,31.6298299364708,-7.98488956271749,"Rue Azbezt, Médina, 40000 Marrakech, Maroc",10.0,9.6,9.8,9.7,9.8,9.8,8.8
+2c86f176ce,31.62222649316008,-7.982916533946991,"99 Derb Sidi moussa Quartier La Bahia, Médina, 40007 Marrakech, Maroc",9.8,9.6,9.8,9.7,9.3,9.7,8.9
+52d174202d,31.621806472700687,-7.9833740958481485,"30 Rue Bouderda Riad Zitoune Jdid, Médina, 40000 Marrakech, Maroc",10.0,9.9,10.0,10.0,9.6,9.9,10.0
+27c35cd8a7,31.62356488660462,-7.9832276701927185,"Douar Graoua, Derb Lala Chacha N° 18, Médina, 40000 Marrakech, Maroc",9.9,9.5,9.6,9.6,9.6,9.8,8.3
+2e9aa7c622,31.6162102040893,-7.98059663799619,"41 Derb Zemrane N56, 40000 Marrakech, Maroc",10.0,9.8,9.9,9.9,9.9,9.6,9.5
+fe248ee6b8,31.6253895403852,-7.9846020918769,"75 derb Boutouil, Marrakech 40000 75, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.7,9.7,9.7,9.6,8.7
+57742382a1,31.624147616759,-7.98352248532,"4 Derb Lalla Chacha, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.7,9.7,9.7,9.7,9.4
+f976da55a2,31.6266503390423,-7.98178643415265,"40000 Rue Arset Loughzail, Médina, 40000 Marrakech, Maroc",9.8,9.8,9.8,9.9,9.8,9.6,9.4
+cc46817034,31.632514961207,-7.996644058694,"N° 6 Derb Jdid, Bab Doukkala, Médina, 40000 Marrakech, Maroc",10.0,9.7,9.9,9.8,9.8,9.6,9.5
+ca6b26000a,31.6315991,-7.9971262,"Derb Dekkak 64, Médina, 40000 Marrakech, Maroc",10.0,9.7,9.8,9.7,9.6,9.5,9.3
+0503532c74,31.632152072482043,-7.996518015861511,"89 Arset Aouzal, Bab Doukala Medina, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.7,9.7,9.5,9.6,9.4
+f3f389bd51,31.6325925150125,-7.99622621357698,"Rue Sidi Ahmed ou Moussa N°14, Médina, 40000 Marrakech, Maroc",9.9,9.5,9.7,9.8,9.6,9.6,10.0
+7b9eca51c7,31.61885073271967,-7.987220138311386,"66/67, Derb Touareg K'sibt N'hass Kasbah, Kasbah, 40000 Marrakech, Maroc",10.0,9.7,9.8,9.8,9.5,9.9,9.3
+0b0a2ee33c,31.6123731971917,-7.98761749243259,"49 Derb Amizmiz Marrakech 49, Kasbah, 40000 Marrakech, Maroc",10.0,9.9,9.9,9.9,9.9,9.5,8.3
+ad1f96a4ad,31.615147,-7.987378,"13 Derb ben Zina La Kasbah, Kasbah, 40000 Marrakech, Maroc",9.9,9.6,9.8,9.8,9.6,9.6,9.7
+3db23a8503,31.6248294,-7.9849709,"derb Boutouil 11, Médina, 40000 Marrakech, Maroc",9.9,9.8,9.9,9.9,9.8,9.9,9.4
+8a80e95cb6,31.629377310536988,-7.984635829925537,"80 Derb El Cadi, Azbeth, Médina, 40000 Marrakech, Maroc",9.8,9.8,9.8,9.8,9.5,9.6,9.0
+a511de12c3,31.6206485803709,-7.98220059907378,"Derb Alaati Allah No 13 Hay Salam, Mellah, 40000 Marrakech, Maroc",9.9,9.6,9.8,9.8,9.3,9.5,8.8
+a05024a249,31.6292673999384,-7.98122462002796,"Quartier Ben Salah, Derb Aiyad n°12, Médina, 40000 Marrakech, Maroc",9.8,9.6,9.7,9.7,9.7,9.0,9.5
+7c4468c43c,31.62779006381603,-7.985520958900452,"63, derb moulay Abdelkader, Dabachi, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.7,9.6,9.6,9.8,8.2
+ffadb4d799,31.6365044,-7.9937025,"96 Sidi Ahmed Soussi 96 bis, Médina, 40000 Marrakech, Maroc",10.0,9.8,9.7,9.8,9.7,9.4,7.5
+faaf61e578,31.61471723346337,-7.986873015400291,"26 derb benzina, Kasbah, 40000 Marrakech, Maroc",9.8,9.6,9.9,9.8,9.7,9.7,9.5
+231ed4a15e,31.6276381730244,-7.987462046627045,"Places des epices N° 37 Derb Aarjane Rahba Lakdima Medina, Médina, 40000 Marrakech, Maroc",9.8,9.6,9.8,9.8,9.3,9.5,8.5
+a05a4383ae,31.5542993724879,-7.97537590445607,"H2X7+46X, 40000 Marrakech, Maroc",9.8,9.5,9.7,9.7,9.5,8.9,10.0
+1743bdf03d,31.61267091924426,-7.989276506780631,"14 Derb Arab kasba, Kasbah, 40000 Marrakech, Maroc",9.9,9.6,9.8,9.8,9.5,9.4,7.3
+81ddba0669,31.62980815549785,-7.9913222466964795,"33 derb snane , Médina, 40000 Marrakech, Maroc",9.9,9.6,9.7,9.7,9.5,9.6,9.5
+be27b6905b,31.623947859497527,-7.987267869046231,"RIAD RUMI N°27 derb Al Akhdar Riad Zitoune Lakdime - MARRAKECH, Médina, 40040 Marrakech, Maroc",9.9,9.6,9.7,9.7,9.4,9.8,9.5
+ad2fbb71a9,31.633826901983557,-7.9853293376250845,"10 & 11, derb El Baroud, Hart Essoura, Médina, 40008 Marrakech, Maroc",9.9,9.5,9.6,9.5,9.4,9.4,8.8
+4b3d658785,31.6313505,-7.9944175,"184, 185 Arset Aouzal Road, Médina, 40000 Marrakech, Maroc",9.9,9.8,9.9,9.9,9.7,9.8,6.3
+8c313d2b7d,31.618223033478582,-7.990119849785482,"56 derb Koudia Marrakech, Kasbah, 40000 Marrakech, Maroc",9.8,9.4,9.7,9.6,9.7,9.7,9.2
+b7cad1e4ba,31.6320077198589,-7.988064607541889,"Rue azbezt derb haj elkhadir n 11, Marrakesh 40000, Médina, 40000 Marrakech, Maroc",10.0,9.7,9.9,9.8,9.8,9.6,10.0
+a1586ff831,31.62342222057573,-7.982974921899224,"62BIS DB LALLA CHACHA DR GRAOUA, Médina, 40040 Marrakech, Maroc",9.9,9.9,9.9,9.9,9.6,9.6,
+aa576cbe0c,31.6271287266067,-7.99077522088024,"9 DERB BOUKILI KSOURS, Médina, 40000 Marrakech, Maroc",9.9,9.8,9.9,9.8,9.4,9.7,10.0
+b0c56a7e30,31.63518515772458,-7.997597347725396,"40000 95, Derb Chourafa, BAB Doukkala, Médina, 40000 Marrakech, Maroc",9.9,9.5,9.7,9.7,9.4,9.0,8.6
+f5416e726e,31.630491792770226,-7.994484901428223,"138 Derb Arset Aouzal Bab Doukkala, Médina, 40000 Marrakech, Maroc",9.9,9.4,9.7,9.6,9.5,9.8,9.2
+60f90b26af,31.627934615594,-7.974187841219,"25 Derb el Makina, Médina, 40000 Marrakech, Maroc",9.8,9.5,9.6,9.6,9.3,8.5,8.5
+d4a15bbaf6,31.6263516720776,-7.98200962489348,"Rue Arset Loughzail, Médina, 40000 Marrakech, Maroc",9.8,9.7,9.8,9.8,9.6,9.5,10.0
+3b5211807d,31.62846150674115,-7.985303699970245,"94 Derb Moulay Abdelkader Derb Dabachi, Médina, 40000 Marrakech, Maroc",10.0,9.5,9.8,9.7,9.4,9.7,9.0
+4a1fa4ed23,31.62662302053404,-7.98456072807312,"29 Derb El Hajra Dabachi, Médina, 40000 Marrakech, Maroc",9.9,9.7,9.7,9.8,9.5,9.8,9.9
+e466f65c40,31.63276949776821,-7.996070476686472,"Médina, 40000 Marrakech, Maroc",9.9,9.5,9.8,9.7,9.5,9.3,8.9
+e186ccc7f5,31.6183506,-7.9822966,"13 Derb Houara, Mellah, 40000 Marrakech, Maroc",9.9,9.7,9.9,9.9,9.8,9.8,8.3
+64c488c130,31.6255698345674,-7.98433381326314,"29 Derb Dabachi, derb Jamaa, Marrakech, Maroc",10.0,9.5,9.7,9.8,9.5,9.5,10.0
+43845ee694,31.6256719,-7.9868935,"46 Derb Zaari, Médina, 40000 Marrakech, Maroc",9.8,9.5,9.7,9.7,9.4,9.8,8.6
+2c381ed6c5,31.632291,-7.990504,"Derb Tizougarine 69 Dar el Bacha - Medina, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.8,9.8,9.4,9.3,8.5
+dcdb629d06,31.624946219756,-7.98472522149486,"12 Derb Jamaa, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.9,9.7,9.4,9.5,9.5
+59ccef2880,31.63783236861427,-7.990737855434418,"23 Derb Khoshba, Zaouia El Abbassia, Medina, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.7,9.7,9.5,9.0,7.5
+e734384951,31.635161850707533,-7.993559860118871,"10 Derb Jamaa quartier Laarouss, Médina, 40000 Marrakech, Maroc",9.9,9.5,9.8,9.7,9.6,9.6,9.5
+91855e5b1a,31.6277784,-7.9896217,"Derb Lafkih Sbai, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.7,9.8,9.4,9.8,8.5
+29b212e3d6,31.6339290759544,-7.99769909484189,"23 Derb Ahlaka Bab Doukkala, Médina, 40000 Marrakech, Maroc",9.9,9.5,9.7,9.7,9.3,9.2,9.0
+21c0ed3937,31.6132754760119,-7.98640134590377,"Rue du Palais Royal, Kasbah N° 189, Kasbah, 40254 Marrakech, Maroc",9.7,9.7,9.9,9.9,9.3,9.5,9.6
+d24393c541,31.62583983104454,-7.985221896212897,"27 Derb El Arsa, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.9,9.7,9.7,9.6,9.6
+c451cb3c83,31.614670901831,-7.977702953642,"13 Derb Jamaa, bab hmar Marrakech, 40000 Marrakech, Maroc",9.8,9.5,9.7,9.7,9.5,8.6,8.3
+8f3b1395b2,31.62979067538206,-7.984633147716522,"47 Derb El Qadi médina Azbezt, Médina, 40030 Marrakech, Maroc",9.8,9.5,9.5,9.7,9.3,9.8,9.9
+0f55a63a79,31.613783911532998,-7.9854503358399995,"Riad Azawan, 21 Derb Chbanate, Kasbah, 40040 Marrakech, Maroc",9.9,9.5,9.7,9.6,9.6,9.2,9.3
+994de6be08,31.6374832068211,-7.99176807706322,"31 derb ihihane sidi ben slimane NO, Médina, 40000 Marrakech, Maroc",10.0,9.9,9.8,9.9,9.9,9.0,
+3afe7a31d3,31.622183085094164,-7.9832424001861,"120, derb Sidi Moussa, Riad Zitoune Jdid, Médina, 40040 Marrakech, Maroc",10.0,9.4,9.7,9.6,9.5,9.6,10.0
+1cc05b86f1,31.6306059807695,-7.985114425464417,"20, Derb Ouali,Kaat Bennahid, Médina, 40000 Marrakech, Maroc",10.0,9.7,9.8,9.9,9.4,9.6,9.4
+023c1a2990,31.62103102324433,-7.985467176040086,"56 bis Derb Jdid, Rue Zitoun el Kdim Marrakesh, Médina, 40000 Marrakech, Maroc",9.7,9.5,9.6,9.5,9.5,9.5,8.5
+07dc34a2b6,31.6404807905222,-7.9919044110452,"13, Derb Enajem, Zaouia el Abassia, Médina, 40000 Marrakech, Maroc",9.9,9.6,9.7,9.7,9.3,8.5,8.9
+2722308b2f,31.624587851216,-7.986413791601,"48 Riad Zitoun Lakdim, Médina, 40000 Marrakech, Maroc",9.8,9.5,9.7,9.7,9.5,9.8,9.0
+6688fd5465,31.630925706421817,-7.98207700252533,"190, Derb Skaya, Quartier Issebtiynne, Médina, 40000 Marrakech, Maroc",9.9,9.4,9.7,9.7,9.6,9.1,9.2
+8dc102a29a,31.574932747076,-7.982291525954,"Elhanae 497 Marrakech, 40000 Marrakech, Maroc",9.3,8.6,8.8,8.8,9.1,8.0,10.0
+2f945033ad,31.6254386169406,-7.98721931252918,"n26 Derb Zaari, Médina, 40000 Marrakech, Maroc",8.2,6.5,6.9,7.0,7.4,8.6,10.0

@@ -1,0 +1,146 @@
+{
+  "n_avis": 32770,
+  "A": {
+    "n_train": 26216,
+    "n_test": 6554,
+    "repartition": {
+      "positif": 0.868,
+      "neutre": 0.093,
+      "negatif": 0.039
+    },
+    "cv": {
+      "Régression logistique": {
+        "f1_macro": [
+          0.789,
+          0.0029
+        ],
+        "balanced_accuracy": [
+          0.8026,
+          0.0062
+        ],
+        "accuracy": [
+          0.9219,
+          0.0023
+        ],
+        "temps_s": 61.5
+      },
+      "SVM linéaire": {
+        "f1_macro": [
+          0.791,
+          0.0052
+        ],
+        "balanced_accuracy": [
+          0.7694,
+          0.0117
+        ],
+        "accuracy": [
+          0.9292,
+          0.0014
+        ],
+        "temps_s": 40.4
+      },
+      "Naive Bayes (complément)": {
+        "f1_macro": [
+          0.6796,
+          0.0048
+        ],
+        "balanced_accuracy": [
+          0.7767,
+          0.0106
+        ],
+        "accuracy": [
+          0.8422,
+          0.0037
+        ],
+        "temps_s": 25.5
+      },
+      "XGBoost": {
+        "f1_macro": [
+          0.7856,
+          0.0045
+        ],
+        "balanced_accuracy": [
+          0.8343,
+          0.0072
+        ],
+        "accuracy": [
+          0.9168,
+          0.0022
+        ],
+        "temps_s": 2020.9
+      }
+    },
+    "meilleur": "SVM linéaire",
+    "test": {
+      "f1_macro": 0.7939,
+      "balanced_accuracy": 0.78,
+      "rapport": {
+        "negatif": {
+          "precision": 0.8090909090909091,
+          "recall": 0.6953125,
+          "f1-score": 0.7478991596638656,
+          "support": 256.0
+        },
+        "neutre": {
+          "precision": 0.6570972886762361,
+          "recall": 0.6754098360655738,
+          "f1-score": 0.666127728375101,
+          "support": 610.0
+        },
+        "positif": {
+          "precision": 0.9661818818994218,
+          "recall": 0.9694092827004219,
+          "f1-score": 0.9677928916191312,
+          "support": 5688.0
+        },
+        "accuracy": 0.931339639914556,
+        "macro avg": {
+          "precision": 0.8107900265555222,
+          "recall": 0.7800438729219986,
+          "f1-score": 0.7939399265526993,
+          "support": 6554.0
+        },
+        "weighted avg": {
+          "precision": 0.9312784807848167,
+          "recall": 0.931339639914556,
+          "f1-score": 0.9311269555557491,
+          "support": 6554.0
+        }
+      }
+    }
+  },
+  "B": {
+    "cv": {
+      "Référence (moyenne)": {
+        "MAE": 1.1341,
+        "RMSE": 1.5903,
+        "R2": -0.0001,
+        "R2_std": 0.0001
+      },
+      "Ridge": {
+        "MAE": 0.7937,
+        "RMSE": 1.2263,
+        "R2": 0.4053,
+        "R2_std": 0.004
+      },
+      "Forêt aléatoire": {
+        "MAE": 0.792,
+        "RMSE": 1.2286,
+        "R2": 0.4031,
+        "R2_std": 0.0037
+      },
+      "XGBoost": {
+        "MAE": 0.7964,
+        "RMSE": 1.2366,
+        "R2": 0.3954,
+        "R2_std": 0.0052
+      }
+    },
+    "meilleur": "Ridge",
+    "test": {
+      "MAE": 0.7717,
+      "RMSE": 1.1778,
+      "R2": 0.4241
+    }
+  }
+}
