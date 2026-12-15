@@ -14,15 +14,15 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-import pandas as pd  # noqa: E402
+import matplotlib.pyplot as plt  
+import pandas as pd  
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import (CLASSES, FICHIER_AVIS, FICHIER_LIEUX, FIGURES, MODELS, ROOT, SEUIL_NEGATIF,  # noqa: E402
+from config import (CLASSES, FICHIER_AVIS, FICHIER_LIEUX, FIGURES, MODELS, ROOT, SEUIL_NEGATIF, 
                     SEUIL_POSITIF)
 
-LIEN_APP = "https://VOTRE-APP.streamlit.app"      # <- à remplacer après le déploiement
-LIEN_GITHUB = "https://github.com/VOTRE-COMPTE/capstone-avis-touristiques"   # <- à remplacer
+LIEN_APP = "https://capstone-avis-touristiques.streamlit.app/"      
+LIEN_GITHUB = "https://github.com/Halima-Lemdarsi/capstone-avis-touristiques"   
 
 
 def figures_eda(avis, lieux):

@@ -54,7 +54,7 @@ python src/enrich_geo.py
 
 # 4. Préparation, modèles, rapport :
 python src/preprocessing.py
-python src/train.py              # ou --rapide pour un test sur 8 000 avis
+python src/train.py              
 python src/rapport.py
 
 # 5. Application :
