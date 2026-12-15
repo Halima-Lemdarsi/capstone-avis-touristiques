@@ -2,7 +2,7 @@
 
 **Capstone Project Data Science — EHTP, 2e année GIS — Sujet n° 7**
 Équipe : *Halima Lemdarsi et Omar Bensalah* · Date : 15/12/2026
-Dépôt GitHub : https://github.com/VOTRE-COMPTE/capstone-avis-touristiques · **Application déployée : https://VOTRE-APP.streamlit.app**
+Dépôt GitHub : [https://github.com/VOTRE-COMPTE/capstone-avis-touristiques](https://github.com/Halima-Lemdarsi/capstone-avis-touristiques) · **Application déployée : [https://VOTRE-APP.streamlit.app](https://capstone-avis-touristiques.streamlit.app/)**
 
 ---
 
