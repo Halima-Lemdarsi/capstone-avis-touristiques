@@ -1,7 +1,7 @@
 # Avis touristiques et recommandation de lieux — Marrakech, Fès, Agadir
 
 **Capstone Project Data Science — EHTP, 2e année GIS — Sujet n° 7**
-Équipe : *[noms des membres]* · Date : 15/12/2026
+Équipe : *Halima Lemdarsi et Omar Bensalah* · Date : 15/12/2026
 Dépôt GitHub : https://github.com/VOTRE-COMPTE/capstone-avis-touristiques · **Application déployée : https://VOTRE-APP.streamlit.app**
 
 ---
