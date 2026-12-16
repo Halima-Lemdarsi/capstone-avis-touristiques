@@ -219,7 +219,7 @@ with onglet[3]:
                             labels={"mean": "Note moyenne /10", "date_avis": ""}), width="stretch")
 
     if (MODELS / "metriques.json").exists():
-                             met = json.loads((MODELS / "metriques.json").read_text(encoding="cp1252", errors="replace"))
+        met = json.loads((MODELS / "metriques.json").read_text())
         st.subheader("Comparaison des modèles (validation croisée à 5 plis)")
         a, b = st.columns(2)
         a.markdown("**Sentiment** – F1 macro et exactitude équilibrée")
