@@ -9,7 +9,7 @@
       "negatif": 0.039
     },
     "cv": {
-      "Régression logistique": {
+      "Rï¿½gression logistique": {
         "f1_macro": [
           0.789,
           0.0029
@@ -24,7 +24,7 @@
         ],
         "temps_s": 61.5
       },
-      "SVM linéaire": {
+      "SVM linï¿½aire": {
         "f1_macro": [
           0.791,
           0.0052
@@ -39,7 +39,7 @@
         ],
         "temps_s": 40.4
       },
-      "Naive Bayes (complément)": {
+      "Naive Bayes (complï¿½ment)": {
         "f1_macro": [
           0.6796,
           0.0048
@@ -70,7 +70,7 @@
         "temps_s": 2020.9
       }
     },
-    "meilleur": "SVM linéaire",
+    "meilleur": "SVM linï¿½aire",
     "test": {
       "f1_macro": 0.7939,
       "balanced_accuracy": 0.78,
@@ -107,11 +107,23 @@
           "support": 6554.0
         }
       }
+    },
+    "ablation_titres": {
+      "avec_titres": {
+        "f1_macro": 0.7926,
+        "balanced_accuracy": 0.7772,
+        "rappel_negatif": 0.6914
+      },
+      "sans_titres": {
+        "f1_macro": 0.5818,
+        "balanced_accuracy": 0.574,
+        "rappel_negatif": 0.3984
+      }
     }
   },
   "B": {
     "cv": {
-      "Référence (moyenne)": {
+      "Rï¿½fï¿½rence (moyenne)": {
         "MAE": 1.1341,
         "RMSE": 1.5903,
         "R2": -0.0001,
@@ -123,7 +135,7 @@
         "R2": 0.4053,
         "R2_std": 0.004
       },
-      "Forêt aléatoire": {
+      "Forï¿½t alï¿½atoire": {
         "MAE": 0.792,
         "RMSE": 1.2286,
         "R2": 0.4031,
