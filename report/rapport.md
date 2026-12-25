@@ -72,7 +72,7 @@ il n'a pas été retenu, et la diversité des sources est assurée par OpenStree
 seconde source (`source`, `echelle` : une note sur 5 est ramenée sur 10).
 
 ### 2.2 Description du jeu de données
-- **32,770 avis** sur **409 établissements**, publiés entre le
+- **32,770 avis** sur **406 établissements**, publiés entre le
   13/12/2023 et le 13/12/2026.
 - Types d'établissements : riad (170), hôtel (145), maison d'hôtes (42), appartement (35), auberge (10), villa (7).
 
