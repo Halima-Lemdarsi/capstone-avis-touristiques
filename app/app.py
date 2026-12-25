@@ -100,7 +100,7 @@ avis, lieux = charger()
 m_sent, m_note = modeles(avis)
 
 st.title("Avis touristiques & recommandation de lieux")
-st.caption(f"Marrakech · Fès · Agadir — {len(avis):,} avis Booking sur {len(lieux)} établissements, "
+st.caption(f"Marrakech · Fès · Agadir — {len(avis):,} avis Booking sur {avis.lieu_id.nunique()} établissements, "
            "enrichis avec OpenStreetMap".replace(",", " "))
 
 onglet = st.tabs(["🗺️ Carte du sentiment", "⭐ Recommandation", "📝 Analyser un avis", "📊 Données & modèles"])
