@@ -171,8 +171,7 @@ RMSE **1.178**, R² **0.424**.
 ![SHAP note](figures/B_shap_note.png)
 
 **Interprétation.** Le R² reste modéré : une part importante de la note dépend de l'expérience personnelle du séjour,
-que des variables de contexte ne peuvent pas capter. Le modèle reste utile pour **classer** les établissements pour
-un profil donné, ce qui est le besoin de la recommandation.
+que des variables de contexte ne peuvent pas capter. Le modèle classe surtout les établissements selon leur qualité globale : le profil du voyageur modifie légèrement la note prédite, mais pas l'ordre.
 
 ## 6. Déploiement
 Application **Streamlit** (`app/app.py`), déployée sur Streamlit Community Cloud : **(https://capstone-avis-touristiques.streamlit.app/)**
