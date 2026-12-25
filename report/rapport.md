@@ -175,7 +175,7 @@ que des variables de contexte ne peuvent pas capter. Le modèle reste utile pour
 un profil donné, ce qui est le besoin de la recommandation.
 
 ## 6. Déploiement
-Application **Streamlit** (`app/app.py`), déployée sur Streamlit Community Cloud : **[https://VOTRE-APP.streamlit.app](https://capstone-avis-touristiques.streamlit.app/)**
+Application **Streamlit** (`app/app.py`), déployée sur Streamlit Community Cloud : **(https://capstone-avis-touristiques.streamlit.app/)**
 1. **Carte du sentiment** : établissements colorés selon leur score de sentiment moyen, couche de satisfaction
    moyenne par quartier, graphique des quartiers.
 2. **Recommandation** : choix de la ville, du profil, de la saison et du budget → 10 meilleurs lieux et leur carte.
