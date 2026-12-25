@@ -3,6 +3,7 @@
 
     python src/train.py            # tout le jeu de données
     python src/train.py --rapide   # sous-échantillon de 8 000 avis pour tester vite
+    python src/train.py --ablation # seulement le test avec / sans les titres (environ 1 minute)
 
 Tâche A — sentiment de l'avis (négatif / neutre / positif), 4 modèles comparés :
     régression logistique, SVM linéaire, Naive Bayes complément, XGBoost
@@ -134,6 +135,25 @@ def tache_a(df, res):
     graphe_comparaison(res["A"]["cv"], "f1_macro", "F1 macro (validation croisée 5 plis)", "A_comparaison_modeles.png")
 
 
+def ablation_titres(df, res):
+    """Mesure l'effet des titres : même SVM linéaire, même découpage, avec puis sans les titres.
+    Les titres Booking (« Exceptionnel », « Mauvais »...) reflètent souvent la note, donc la cible."""
+    print("\n=== Ablation : SVM linéaire avec et sans les titres ===")
+    y = df.sentiment.map({c: i for i, c in enumerate(CLASSES)})
+    res["A"]["ablation_titres"] = {}
+    for nom, d in {"avec_titres": df, "sans_titres": df.assign(titre="")}.items():
+        X = preparer_texte(d)[["texte_pos", "texte_neg"] + CAT_A + NUM_A]
+        Xtr, Xte, ytr, yte = train_test_split(X, y, test_size=0.2, stratify=y, random_state=SEED)
+        pipe = Pipeline([("prep", preprocesseur_a()), ("clf", modeles_a()["SVM linéaire"])]).fit(Xtr, ytr)
+        pred = pipe.predict(Xte)
+        r = {"f1_macro": round(f1_score(yte, pred, average="macro"), 4),
+             "balanced_accuracy": round(balanced_accuracy_score(yte, pred), 4),
+             "rappel_negatif": round(float((pred[yte == 0] == 0).mean()), 4)}
+        res["A"]["ablation_titres"][nom] = r
+        print(f"  {nom:12s} F1 macro {r['f1_macro']:.3f} | bal. acc {r['balanced_accuracy']:.3f} | "
+              f"rappel négatif {r['rappel_negatif']:.3f}")
+
+
 def interpreter_a(Xtr, ytr, Xte, poids):
     # 1) Régression logistique : mots les plus associés à chaque classe
     pipe = Pipeline([("prep", preprocesseur_a()), ("clf", modeles_a()["Régression logistique"])]).fit(Xtr, ytr)
@@ -247,13 +267,20 @@ def graphe_comparaison(cv, metrique, titre, fichier):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--rapide", action="store_true")
+    ap.add_argument("--ablation", action="store_true", help="lance seulement le test avec / sans titres")
     a = ap.parse_args()
     df = pd.read_csv(FICHIER_AVIS)
     if a.rapide and len(df) > 8000:
         df = df.sample(8000, random_state=SEED)
     print(f"{len(df)} avis chargés")
-    res = {"n_avis": len(df)}
-    tache_a(df, res)
-    tache_b(df, res)
-    (MODELS / "metriques.json").write_text(json.dumps(res, ensure_ascii=False, indent=2, default=float))
+    f_met = MODELS / "metriques.json"          # cp1252 : encodage attendu par app/app.py
+    if a.ablation:                             # complète les métriques existantes sans tout réentraîner
+        res = json.loads(f_met.read_text(encoding="cp1252"))
+        ablation_titres(df, res)
+    else:
+        res = {"n_avis": len(df)}
+        tache_a(df, res)
+        ablation_titres(df, res)
+        tache_b(df, res)
+    f_met.write_text(json.dumps(res, ensure_ascii=False, indent=2, default=float), encoding="cp1252")
     print("\nModèles et métriques enregistrés dans", MODELS)
